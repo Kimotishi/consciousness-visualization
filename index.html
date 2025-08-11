@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Сознание 3.0 — визуализация разума как нейронной сети с фракталами, звуком и голосом">
+    <title>Сознание 3.0</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="neuralCanvas"></canvas>
+
+<div class="ui">
+    <div class="title">Сознание 3.0</div>
+    <div class="description">
+        Самоорганизующаяся, говорящая, музыкальная сеть. Каждый клик — новая мысль.
+    </div>
+    <div class="controls">
+        <button id="reset">Перезапустить</button>
+        <button id="connect">Подключиться к Сети</button>
+    </div>
+    <div class="frequency-meter">
+        <div class="frequency-bar" id="freqBar"></div>
+    </div>
+    <div class="state-indicator">
+        <div class="state-dot state-zen active"></div>
+    </div>
+    <div class="activity-graph">
+        <canvas class="graph-line" id="graphCanvas"></canvas>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/fractal.js"></script>
+<script src="js/tts.js"></script>
+<script src="js/multiplayer-client.js"></script>
+</body>
+</html>
